@@ -1,6 +1,6 @@
 {
   "note": "Kada Kada Lorry settings, read by the app at start. Numbers only; the app keeps each one inside its own limits (src/app.js). latest_code: raise to the new version code only once it is LIVE on Play.",
-  "latest_code": 1,
+  "latest_code": 2,
   "force_below": 0,
   "upd_on": 1,
   "ad_hold_ms": 1000,
